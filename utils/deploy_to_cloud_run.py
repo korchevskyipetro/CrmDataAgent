@@ -13,12 +13,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+from pathlib import Path
 import os
 import subprocess
 import sys
 
-sys.path.append(".")
-from src.agents.config_env import prepare_environment
+sys.path.append(str(Path(__file__).parent.parent))
+from src.shared.config_env import prepare_environment
 
 prepare_environment()
 
